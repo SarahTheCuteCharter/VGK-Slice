@@ -1,3 +1,14 @@
+<!-- testing my syntax -->
+
+<h1 align="center">VGK-Slice</h1>
+<br/>
+<div align="center">
+  <a href="https://youtu.be/dQw4w9WgXcQ?is=mgJQ4c8L4V_3DVBQ">
+    <img src="art/banner.png" alt="VGK-Slice Logo" width="300" height="200">
+  </a>
+## 
+
+<details>
 <!-- Thanks soushimiya for this README template! -->
 <!-- Improved compatibility of back to top link: See: https://github.com/othneildrew/Best-README-Template/pull/73 -->
 <a id="readme-top"></a>
@@ -21,7 +32,7 @@
 
 
 <!-- PROJECT LOGO -->
-<br />
+<br/>
 <div align="center">
   <a href="https://github.com/Psych-Slice/P-Slice">
     <img src="art/banner.png" alt="Logo" width="300" height="200">
@@ -138,3 +149,4 @@ Distributed under the Apache License 2.0. See [Licence](https://github.com/Psych
 [issues-url]: https://github.com/Psych-Slice/P-Slice/issues
 [license-shield]: https://img.shields.io/github/license/Psych-Slice/P-Slice.svg?style=for-the-badge
 [license-url]: https://github.com/Psych-Slice/P-Slice/blob/master/LICENSE.txt!
+</details>
