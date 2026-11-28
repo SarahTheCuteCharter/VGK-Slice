@@ -4,7 +4,7 @@
 <br/>
 <div align="center">
   <a href="https://youtu.be/dQw4w9WgXcQ?is=mgJQ4c8L4V_3DVBQ">
-    <img src="art/banner.png" alt="VGK-Slice Logo" width="300" height="200">
+    <img src="art/banner1.png" alt="VGK-Slice Logo" width="300" height="200">
   </a>
 ## 
 
