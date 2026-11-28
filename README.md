@@ -1,14 +1,20 @@
 <!-- testing my syntax -->
 
-<h1 align="center">VGK-Slice</h1>
-<br/>
 <div align="center">
   <a href="https://youtu.be/dQw4w9WgXcQ?is=mgJQ4c8L4V_3DVBQ">
-    <img src="art/banner1.png" alt="VGK-Slice Logo" width="300" height="200">
+    <img src="art/banner1.png" alt="VGK-Slice Logo" width="150" height="150">
   </a>
-## 
+<h1 align="center"> VGK-Slice</h1>
+  
+*VGK-Slice, an P-Slice modification but with more resources and optimization, good for Gameplay, and Spamtracks.*
+
+<h2 align="center"> Introduction</h2>
+
+Welcome to VGK-Slice, a Rhyps Engine but for P-Slice, now a second option if Rhyps Engine get cancelled!
 
 <details>
+  <summary><h2> Original P-Slice Description </h2></summary>
+
 <!-- Thanks soushimiya for this README template! -->
 <!-- Improved compatibility of back to top link: See: https://github.com/othneildrew/Best-README-Template/pull/73 -->
 <a id="readme-top"></a>
