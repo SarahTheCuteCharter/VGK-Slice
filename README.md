@@ -4,13 +4,38 @@
   <a href="https://youtu.be/dQw4w9WgXcQ?is=mgJQ4c8L4V_3DVBQ">
     <img src="art/banner1.png" alt="VGK-Slice Logo" width="150" height="150">
   </a>
-<h1 align="center"> VGK-Slice</h1>
+
+# VGK-Slice
   
 *VGK-Slice, an P-Slice modification but with more resources and optimization, good for Gameplay, and Spamtracks.*
 
-<h2 align="center"> Introduction</h2>
+# Introduction
 
-Welcome to VGK-Slice, a Rhyps Engine but for P-Slice, now a second option if Rhyps Engine get cancelled!
+Welcome to VGK-Slice, a Rhyps Engine alternative built on top of P-Slice! This project aims to bring the features, optimizations, improvements, and overall experience of the Rhyps Engine into a different engine base, providing another option for the Friday Night Funkin' community.
+
+# About the Project
+
+VGK-Slice was created as a second option for users who enjoy the Rhyps Engine ecosystem but also want to experience the possibilities of P-Slice. It is also intended to serve as an alternative project in case development of Rhyps Engine is ever discontinued or cancelled.
+
+# Main Goals
+
+Our goal is to improve performance, provide better support for massive charts and spamtracks, introduce useful quality-of-life features, and make the engine more stable and accessible for players and mod creators.
+
+# Available Editions
+
+VGK-Slice will also feature multiple editions, including standard and enhanced versions, as well as dedicated SPAM editions designed specifically for demanding charts and intensive gameplay.
+
+# Contract if no downloads available
+
+discord:*arjenmatt512*
+twitter:*@aen04fm*
+instagram:*1alonsin_04*
+
+**ONLY CONTRACT THROUGH ONE OF THESE PLATFORMS IF NECESSARY. DON'T ASK ME SILLY QUESTIONS, JUST QUESTIONS ABOUT THE ENGINE AND ISSUES!**
+
+# Our Philosophy
+
+*"fnf engines is like eating noddles, you like one, then you stop liking them, then you start liking another, and so on."* - say Zuh Bi Tix in the ancient china.
 
 <details>
   <summary><h2> Original P-Slice Description </h2></summary>
