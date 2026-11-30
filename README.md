@@ -1,41 +1,139 @@
-<!-- testing my syntax -->
-
+<!-- THANKS FOR FORK OR OPEN THAT README,I APPRECIATE! (idk why i'm appreciated this lol) -->
 <div align="center">
   <a href="https://youtu.be/dQw4w9WgXcQ?is=mgJQ4c8L4V_3DVBQ">
     <img src="art/banner1.png" alt="VGK-Slice Logo" width="150" height="150">
   </a>
 
 # VGK-Slice
-  
-*VGK-Slice, an P-Slice modification but with more resources and optimization, good for Gameplay, and Spamtracks.*
+
+*VGK-Slice, a P-Slice modification with additional features, improved optimization, and better support for gameplay, massive charts, and spamtracks.*
+
+</div>
 
 # Introduction
 
-Welcome to VGK-Slice, a Rhyps Engine alternative built on top of P-Slice! This project aims to bring the features, optimizations, improvements, and overall experience of the Rhyps Engine into a different engine base, providing another option for the Friday Night Funkin' community.
+Welcome to VGK-Slice, a Rhyps Engine alternative built on top of P-Slice! This project aims to bring features, optimizations, improvements, and ideas from the Rhyps Engine ecosystem into a different engine base, providing another option for the Friday Night Funkin' community.
+
+VGK-Slice is designed for players and mod creators who want a different experience with P-Slice, featuring performance improvements, additional functionality, and specialized tools for demanding charts.
 
 # About the Project
 
-VGK-Slice was created as a second option for users who enjoy the Rhyps Engine ecosystem but also want to experience the possibilities of P-Slice. It is also intended to serve as an alternative project in case development of Rhyps Engine is ever discontinued or cancelled.
+VGK-Slice was created as a second option for users who enjoy the Rhyps Engine ecosystem but also want to explore the possibilities of P-Slice.
+
+It is also intended to serve as an alternative project in case development of Rhyps Engine is ever discontinued or cancelled.
+
+The project focuses on maintaining a balance between performance, stability, customization, and usability, without forgetting the original spirit of Friday Night Funkin' engines.
 
 # Main Goals
 
-Our goal is to improve performance, provide better support for massive charts and spamtracks, introduce useful quality-of-life features, and make the engine more stable and accessible for players and mod creators.
+Our main goals are:
+
+- Improve overall engine performance and stability.
+- Provide better support for massive charts.
+- Optimize gameplay for spamtracks and demanding charts.
+- Introduce additional quality-of-life features.
+- Improve chart loading and resource management.
+- Make the engine more accessible for players and mod creators.
+- Reduce unnecessary crashes and improve error handling.
+- Expand customization and configuration options.
+
+# Features
+
+VGK-Slice aims to introduce several features and improvements, including:
+
+- **V-Sync Option:** An option to enable or disable vertical synchronization, with support for high refresh rates.
+- **Spamtrack Optimization:** Performance improvements specifically designed for charts containing large quantities of notes.
+- **Improved Error Handling:** Display error messages instead of immediately closing the engine whenever a recoverable error occurs.
+- **Chart Compatibility:** Better handling of demanding charts and large amounts of chart data.
+- **Additional Settings:** More customization options for players.
+
+*Features may change throughout development.*
 
 # Available Editions
 
-VGK-Slice will also feature multiple editions, including standard and enhanced versions, as well as dedicated SPAM editions designed specifically for demanding charts and intensive gameplay.
+VGK-Slice will feature four different Android APK editions:
 
-# Contract Me! (質問してください！)
+| Edition | Description |
+|---|---|
+| VGK-Slice | Original edition with the essential features. |
+| VGK-Slice+ | Enhanced edition with additional features. |
+| VGK-Slice SPAM | Specialized edition for spamtracks and demanding charts. |
+| VGK-Slice SPAM+ | Enhanced SPAM edition with additional features. |
 
-discord:*arjenmatt512*
-twitter:*@aen04fm*
-instagram:*1alonsin_04*
+Each edition is intended for a different type of user and gameplay experience.
 
-**ONLY CONTRACT THROUGH ONE OF THESE PLATFORMS IF NECESSARY. DON'T ASK ME SILLY QUESTIONS, JUST QUESTIONS ABOUT THE ENGINE AND ISSUES!**
+# Modpack Manager (Planned for v1.1)
+
+VGK-Slice plans to introduce an integrated Modpack Manager that allows users to browse and download mods directly from GitHub repositories.
+
+The manager will support two repositories:
+
+- **Mods-For-JS-Engine**
+- **Mods-For-Rhyps-Engine**
+
+Users will be able to browse the available folders and download individual modpacks instead of downloading entire repositories.
+
+The system will also aim to adapt or port selected mods to VGK-Slice when necessary.
+
+This approach helps reduce unnecessary downloads and gives users more control over which content they want to install.
+
+# Error Handling
+
+One of the project's goals is to improve how the engine handles errors.
+
+Instead of immediately closing the game whenever a recoverable problem occurs, VGK-Slice aims to display an informative error screen.
+
+Examples include:
+
+- Missing chart `.json` files.
+- Mods that fail to load.
+- Missing resources.
+- Invalid or incompatible chart data.
+
+The objective is to make troubleshooting easier and provide a more reliable experience.
+
+# Development
+
+VGK-Slice is an ongoing project. Features, optimizations, and compatibility improvements may be introduced or modified throughout development.
+
+Bug reports, suggestions, and contributions related to the engine are welcome.
+
+Please provide useful information when reporting issues, such as the engine edition, the affected chart or mod, and the error message whenever possible.
+
+# Compatibility and Performance
+
+VGK-Slice aims to improve compatibility with demanding charts while maintaining stable gameplay.
+
+Performance may vary depending on the Android device, available memory, chart complexity, and engine configuration.
+
+High FPS alone does not guarantee that every chart will work correctly. Stability, loading performance, memory management, and charting functionality are also important parts of development.
+
+# Contact Me
+
+Contract use one of the following platforms if you want:
+
+- Discord: *arjenmatt512*
+- Twitter/X: *@aen04fm*
+- Instagram: *1alonsin_04*
+
+**ONLY CONTACT ME THROUGH ONE OF THESE PLATFORMS IF NECESSARY. DON'T ASK ME SILLY QUESTIONS, ONLY QUESTIONS ABOUT THE ENGINE, BUG REPORTS, AND ISSUES!**
+
+# Credits
+
+Credits will be given to the original developers, contributors, and other people whose work is used in the project.
+
+VGK-Slice is based on P-Slice and is intended to remain a separate project with its own modifications and improvements.
 
 # Our Philosophy
 
-*"fnf engines is like eating noddles, you like one, then you stop liking them, then you start liking another, and so on."* - say Zuh Bi Tix in the ancient china.
+*"fnf engines is like eating noddles, you like one, then you stop liking them, then you start liking another, and so on."*
+
+— Zuh Bi Tix, 568, Ancient China.
+
+---
+
+**VGK-Slice — Different engine base, same spirit of optimization.**
+
 
 <details>
   <summary><h2> Original P-Slice Description </h2></summary>
@@ -50,8 +148,6 @@ instagram:*1alonsin_04*
 *** Don't forget to give the project a star!
 *** Thanks again! Now go create something AMAZING! :D
 -->
-
-
 
 <!-- PROJECT SHIELDS -->
 [![Contributors][contributors-shield]][contributors-url]
