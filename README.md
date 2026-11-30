@@ -25,7 +25,7 @@ Our goal is to improve performance, provide better support for massive charts an
 
 VGK-Slice will also feature multiple editions, including standard and enhanced versions, as well as dedicated SPAM editions designed specifically for demanding charts and intensive gameplay.
 
-# Contract if no downloads available
+# Contract Me! (質問してください！)
 
 discord:*arjenmatt512*
 twitter:*@aen04fm*
